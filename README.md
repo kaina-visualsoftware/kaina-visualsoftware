@@ -1,4 +1,4 @@
-<h2 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Olá, eu sou Kainã Magdiel</h2>
+<h2 align="center">Hi, dev</h2>
 
 <!-- ![Banner de Testes e Qualidade](./fushi/img_readme/Banner.png) -->
 <!-- Sugestão: Trocar a imagem do banner por uma relacionada a QA, código limpo ou automação -->
@@ -20,14 +20,8 @@
 </div>
 <br/>
 
-<div align="center">
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaina-visualsoftware&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaina-visualsoftware&theme=github_dark)
-
-</div>
-
-
+ <!-- 
 <div align="center">
   <h3>📋 Projetos de Teste & Automação</h3>
 <div>
@@ -47,8 +41,11 @@ Repositório de estudos e anotações baseadas no syllabus do **ISTQB/CTFL**. In
 🔗 [Link para o Repositório]
 
 </div>
-
 <br>
+
+-->
+
+
 
 #
 
